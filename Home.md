@@ -1,4 +1,4 @@
-# Welcome to the Parkapedia wiki!
+# Welcome to the Parksapedia wiki!
 
 ## The group
 * Abby Spalding
